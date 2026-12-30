@@ -112,50 +112,67 @@
 @media(prefers-reduced-motion:reduce){.floating-chip,.achievement-number,.contact-section .button-primary{animation:none}.hero h1,.hero h2,.hero-text,.hero-actions,.hero-links,.intro-label,.eyebrow{opacity:1;transform:none}}
 
 
-/* ===== FINAL PROFILE PHOTO SIZE REFINEMENT ===== */
-/* Header and footer photos stay compact; only the main hero portrait is enlarged. */
-.brand { gap: 8px; font-size: 12px; }
-.brand-mark-img {
-  width: 30px;
-  height: 30px;
-  min-width: 30px;
-  border-radius: 9px;
+/* ===== PROJECT VISIBILITY SAFEGUARD ===== */
+/* Project cards remain visible even if an animation script or observer fails. */
+#projects.reveal,
+#projects .project-card,
+#projects .project-card.stagger {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
 }
-.brand-mark-img img { border-radius: 9px; }
+#projects .project-card.stagger {
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+#projects .project-card.stagger:hover {
+  transform: translateY(-5px);
+}
 
-.profile-avatar-large {
-  width: 158px;
-  height: 190px;
-  border-radius: 22px;
-  margin-bottom: 24px;
-  box-shadow: 0 0 42px rgba(101,168,255,.28);
+/* ===== PROFESSIONAL DEVELOPMENT SECTION ===== */
+.development-card {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 22px;
+  padding: 30px;
+  background: linear-gradient(130deg, #111a2b, #0d1320);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  transition: transform .25s, border-color .25s, box-shadow .25s;
 }
-.profile-avatar-large img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-  border-radius: 22px;
+.development-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(101,168,255,.35);
+  box-shadow: 0 15px 50px rgba(0,0,0,.25);
 }
-.profile-card {
-  width: 320px;
-  min-height: 390px;
-  padding: 25px 28px;
+.development-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: var(--blue);
+  background: #1b2b47;
+  font-size: 25px;
 }
-.profile-card h3 { font-size: 25px; margin: 8px 0 19px; }
-
+.development-content h3 {
+  margin: 5px 0 10px;
+  font: 600 23px var(--display);
+}
+.development-content > p:not(.eyebrow) {
+  max-width: 850px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.development-details {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+  color: #cbd5e5;
+  font-size: 12px;
+}
+.development-details strong { color: var(--blue); }
 @media(max-width:640px) {
-  .brand { font-size: 11px; }
-  .brand-mark-img { width: 28px; height: 28px; min-width: 28px; }
-  .profile-avatar-large {
-    width: 148px;
-    height: 178px;
-    border-radius: 20px;
-  }
-  .profile-avatar-large img { border-radius: 20px; }
-  .profile-card {
-    width: 270px;
-    min-height: 370px;
-    padding: 22px;
-  }
+  .development-card { grid-template-columns: 1fr; padding: 23px; }
+  .development-content h3 { font-size: 20px; }
+  .nav { max-height: calc(100vh - 75px); overflow-y: auto; }
 }
