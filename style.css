@@ -44,3 +44,69 @@
 
 /* ===== REDUCED MOTION ===== */
 @media(prefers-reduced-motion:reduce){.reveal,.stagger{opacity:1;transform:none;transition:none}.bg-glow{animation:none}#particles{display:none}}
+
+
+/* ===== PROFILE AVATAR SIZES ===== */
+.profile-avatar-large{width:120px;height:120px;border-radius:32px;margin-bottom:28px;box-shadow:0 0 40px rgba(101,168,255,.3)}
+.profile-avatar-large img{border-radius:32px}
+
+.brand-mark-img{width:34px;height:34px;border-radius:11px;overflow:hidden}
+.brand-mark-img img{width:100%;height:100%;object-fit:cover;border-radius:11px}
+
+/* ===== THREE.JS CANVAS ===== */
+#three-canvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.6}
+
+/* ===== GSAP SCROLL ANIMATION CLASSES ===== */
+.gsap-reveal{opacity:0;transform:translateY(60px)}
+.gsap-stagger{opacity:0;transform:translateY(40px)}
+
+/* ===== PROFILE CARD ENHANCED ===== */
+.profile-card{transition:transform .3s ease,box-shadow .3s ease}
+.profile-card:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 30px 100px rgba(101,168,255,.15),0 25px 90px rgba(0,0,0,.4)}
+
+/* ===== HERO TEXT ENTRANCE ===== */
+.hero h1{opacity:0;transform:translateY(30px)}
+.hero h2{opacity:0;transform:translateY(20px)}
+.hero-text{opacity:0;transform:translateY(20px)}
+.hero-actions{opacity:0;transform:translateY(20px)}
+.hero-links{opacity:0;transform:translateY(15px)}
+.intro-label{opacity:0}
+.eyebrow{opacity:0}
+
+/* ===== FLOATING CHIP ANIMATION ===== */
+.floating-chip{animation:chipFloat 3s ease-in-out infinite}
+.chip-top{animation-delay:0s}
+.chip-bottom{animation-delay:1.5s}
+@keyframes chipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* ===== SKILL CARD HOVER GLOW ===== */
+.skill-card{transition:transform .25s,border-color .25s,box-shadow .25s}
+.skill-card:hover{transform:translateY(-5px);border-color:rgba(101,168,255,.4);box-shadow:0 10px 40px rgba(101,168,255,.1)}
+
+/* ===== EDUCATION CARD HOVER ===== */
+.education-card{transition:transform .25s,border-color .25s}
+.education-card:hover{transform:translateX(5px);border-color:rgba(167,139,250,.4)}
+
+/* ===== EXPERIENCE CARD HOVER ===== */
+.experience-card{transition:transform .25s,border-color .25s,box-shadow .25s}
+.experience-card:hover{transform:translateY(-3px);border-color:rgba(101,168,255,.35);box-shadow:0 15px 50px rgba(0,0,0,.3)}
+
+/* ===== ACHIEVEMENT PULSE ===== */
+.achievement-number{animation:achievePulse 3s ease-in-out infinite}
+@keyframes achievePulse{0%,100%{text-shadow:0 0 30px rgba(101,168,255,.3)}50%{text-shadow:0 0 60px rgba(101,168,255,.6)}}
+
+/* ===== CONTACT BUTTON PULSE ===== */
+.contact-section .button-primary{animation:btnPulse 2.5s ease-in-out infinite}
+@keyframes btnPulse{0%,100%{box-shadow:0 0 20px rgba(101,168,255,.25)}50%{box-shadow:0 0 40px rgba(101,168,255,.5)}}
+
+/* ===== SCROLLBAR STYLING ===== */
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:#0a0e18}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--blue),var(--purple));border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#7ab5ff,#b79dff)}
+
+/* ===== SELECTION COLOR ===== */
+::selection{background:rgba(101,168,255,.3);color:#fff}
+
+/* ===== REDUCED MOTION ===== */
+@media(prefers-reduced-motion:reduce){.floating-chip,.achievement-number,.contact-section .button-primary{animation:none}.hero h1,.hero h2,.hero-text,.hero-actions,.hero-links,.intro-label,.eyebrow{opacity:1;transform:none}}
