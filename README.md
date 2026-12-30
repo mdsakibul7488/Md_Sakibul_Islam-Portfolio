@@ -1,15 +1,27 @@
-# Md. Sakibul Islam — Portfolio
+# Md Sakibul Islam — Portfolio
 
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript.
+## Folder Structure
 
-## Run locally
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+```
+Md_Sakibul_Islam-Portfolio/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── assets/
+    ├── images/
+    │   └── sakibul-profile.jpg    ← Your professional photo here
+    └── cv/
+        └── Md_Sakibul_Islam_CV.pdf  ← Your CV PDF here
+```
 
-## Before publishing
-1. Add your professional photo to `assets/images/` if desired.
-2. Add your latest CV as `assets/cv/Md_Sakibul_Islam_CV.pdf`.
-3. Review project descriptions and confirm the actual implementation details.
-4. Check all links and test the website on mobile and desktop.
+## How to Add Your Files
 
-## Deploy with GitHub Pages
-Push the project to a GitHub repository, then open **Settings → Pages**. Select the deployment branch (usually `main`) and root folder (`/`). Save and wait for the published URL.
+1. **Profile Picture**: Put your photo in `assets/images/` and name it `sakibul-profile.jpg`
+2. **CV PDF**: Put your CV in `assets/cv/` and name it `Md_Sakibul_Islam_CV.pdf`
+
+## Deploy to GitHub Pages
+
+1. Push all files (including `assets` folder) to your GitHub repository
+2. Go to Settings → Pages → Select branch `main` → Save
+3. Your site will be live at `https://yourusername.github.io/repo-name/`
